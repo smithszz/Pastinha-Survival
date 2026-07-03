@@ -1,4 +1,5 @@
-**🤖 DISCORD**
+# 🤖 DISCORD
+
 - Chat integrado
 - Logs
 - Tickets

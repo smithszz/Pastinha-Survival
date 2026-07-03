@@ -1,4 +1,5 @@
-**⚔️ COMBATE RPG**
+# ⚔️ COMBATE RPG
+
 - Classes
 - Guerreiro
 - Arqueiro
@@ -6,9 +7,9 @@
 - Assassino
 - Tanque
 - Invocador
-**
-Cada classe:**
 
-Skill Tree própria
-Habilidades ativas
-Habilidades passivas
+**Cada classe:**
+
+- Skill Tree própria
+- Habilidades ativas
+- Habilidades passivas

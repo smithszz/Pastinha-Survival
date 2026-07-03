@@ -1,6 +1,6 @@
-**📚 COLEÇÕES**
+# 📚 COLEÇÕES
 
-Inspirado em Hypixel Skyblock.
+**Inspirado em Hypixel Skyblock.**
 
 - Minérios
 - Pesca

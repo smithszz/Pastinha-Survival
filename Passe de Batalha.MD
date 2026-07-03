@@ -1,8 +1,8 @@
-**🎫 BATTLEPASS**
+# 🎫 BATTLEPASS
 
-100 níveis.
+**100 níveis.**
 
-Recompensas:
+**Recompensas:**
 
 - Pets
 - Cosméticos

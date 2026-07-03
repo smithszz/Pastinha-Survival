@@ -1,4 +1,5 @@
-**🎁 CAIXAS**
+# 🎁 CAIXAS
+
 - Comum
 - Rara
 - Épica

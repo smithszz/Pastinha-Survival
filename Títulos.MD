@@ -1,4 +1,5 @@
-**🎨 COSMÉTICOS**
+# 🎨 COSMÉTICOS
+
 - Emotes
 - Danças
 - Partículas

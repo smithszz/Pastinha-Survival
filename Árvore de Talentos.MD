@@ -1,22 +1,22 @@
-**🌳 ÁRVORE DE TALENTOS**
+# 🌳 ÁRVORE DE TALENTOS
 
 Exemplo:
 
-Mineração:
+**Mineração:**
 
 - +10% Drops
 - +20% Fortuna
 - Vein Miner
 - Auto Smelt
 
-Combate:
+**Combate:**
 
-Crítico
-Vampirismo
-Defesa
+- Crítico
+- Vampirismo
+- Defesa
 
-Pesca:
+**Pesca:**
 
-Tesouros
-XP
-Peixes raros
+- Tesouros
+- XP
+- Peixes raros

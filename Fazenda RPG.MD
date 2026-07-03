@@ -1,9 +1,9 @@
-**🐄 FAZENDA RPG**
+# 🐄 FAZENDA RPG
 
-Animais:
+**Animais:**
 
-Vacas especiais
-Ovelhas especiais
-Galinhas especiais
+- Vacas especiais
+- Ovelhas especiais
+- Galinhas especiais
 
-Sistema de reprodução e genética.
+**Sistema de reprodução e genética.**

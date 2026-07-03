@@ -1,10 +1,11 @@
-**🎣 PESCA RPG**
-Mais de 150 peixes
+# 🎣 PESCA RPG
 
-Categorias:
+**Mais de 150 peixes**
 
-Comum
-Raro
-Épico
-Lendário
-Mítico
+**Categorias:**
+
+- Comum
+- Raro
+- Épico
+- Lendário
+- Mítico

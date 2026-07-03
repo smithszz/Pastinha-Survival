@@ -1,4 +1,5 @@
-**🏛️ DUNGEONS**
+# 🏛️ DUNGEONS
+
 - 20+ Dungeons
 - Mina Perdida
 - Castelo Maldito
@@ -8,6 +9,6 @@
 
 **Sistema:**
 
-Matchmaking
-Dificuldades
-Ranking
+- Matchmaking
+- Dificuldades
+- Ranking

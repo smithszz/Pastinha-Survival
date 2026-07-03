@@ -1,4 +1,5 @@
-**📊 RANKINGS**
+# 📊 RANKINGS
+
 - Dinheiro
 - Kills
 - Skills

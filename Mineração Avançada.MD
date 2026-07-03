@@ -1,15 +1,16 @@
-**⛏️ MINERAÇÃO AVANÇADA**
-Novos Minérios
-Rubi
-Safira
-Topázio
-Ônix
-Titânio
-Adamantium
-Cristal Cósmico
+# ⛏️ MINERAÇÃO AVANÇADA
 
-Todos com:
+- Novos Minérios
+- Rubi
+- Safira
+- Topázio
+- Ônix
+- Titânio
+- Adamantium
+- Cristal Cósmico
 
-Bloco próprio
-Ferramentas próprias
-Armaduras próprias
+**Todos com:**
+
+- Bloco próprio
+- Ferramentas próprias
+- Armaduras próprias
